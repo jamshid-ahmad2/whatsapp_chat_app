@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "694779477270",
+    "project_id": "fypfyp-aaa00",
+    "storage_bucket": "fypfyp-aaa00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:694779477270:android:38fc4b655654dd3e68e437",
+        "android_client_info": {
+          "package_name": "com.example.projectfyp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_RZMkYrujRi7awSqCfY_JOoklf_2KttY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
